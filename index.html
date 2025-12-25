@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charvi Non-Veg Pickles | Traditional & Homemade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,600;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+        <div class="logo">CHARVI <span>PICKLES</span></div>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Pickles</a></li>
+            <li><a href="#karam">Masala Karam</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+<header id="home" class="hero">
+        <div class="hero-text">
+            <h1>Traditional Non-Veg Pickles</h1>
+            <p>Homemade with Love. Spicy. Natural.</p>
+            <a href="#products" class="cta-btn">View Menu</a>
+        </div>
+    </header>
+    <section id="products" class="container">
+        <div class="section-header">
+            <h2>Premium Pickles</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2024/7/432728515/WL/TF/HF/14781623/chicken-pickle-1000x1000.jpeg" alt="Chicken Pickle">
+                </div>
+                <div class="card-content">
+                    <h3>Chicken Pickle <span>చికెన్ పచ్చడి</span></h3>
+                    <p class="price">₹1200 <small>/ kg</small></p>
+                    <a href="https://wa.me/919030757596" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpTCDYID_71VZyjHpQfgdcXS-MkBMWsopBwQ&s" alt="Mutton Pickle">
+                </div>
+                <div class="card-content">
+                    <h3>Mutton Pickle <span>మటన్ పచ్చడి</span></h3>
+                    <p class="price">₹1800 <small>/ kg</small></p>
+                    <a href="https://wa.me/919030757596" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://us.manaruchulu.com/wp-content/uploads/2024/09/Prawns-Pickle-New.jpg" alt="Prawns Pickle">
+                </div>
+                <div class="card-content">
+                    <h3>Prawns Pickle <span>రొయ్యల పచ్చడి</span></h3>
+                    <p class="price">₹1200 <small>/ kg</small></p>
+                    <a href="https://wa.me/919030757596" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://avakaayapickleshouse.com/wp-content/uploads/2024/10/apollo_fish-1.jpg" alt="Fish Pickle">
+                </div>
+                <div class="card-content">
+                    <h3>Fish (Pandukappa) <span>చేప పచ్చడి</span></h3>
+                    <p class="price">₹1800 <small>/ kg</small></p>
+                    <a href="https://wa.me/919030757596" class="order-btn">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="karam" class="special-section">
+        <div class="karam-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRc-Is9Z3zp0jQ_wObOmPuewuJ6sG1uyJuDw&s" alt="Masala Karam">
+            <div class="karam-info">
+                <h2>Masala Karam (కారం పొడి)</h2>
+                <p>Pure, stone-ground traditional masala powder.</p>
+                <p class="price">₹300 <small>/ kg</small></p>
+                <a href="https://wa.me/919030757596" class="cta-btn">Add to Cart</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-box">
+                <h3>Our Address</h3>
+                <p>MVV Apartment, F-Block, Room 636<br>Duvvada, Visakhapatnam</p>
+            </div>
+            <div class="footer-box">
+                <h3>Order Via</h3>
+                <p>📞 9030757596</p>
+                <p>📞 8686551188</p>
+            </div>
+            <div class="footer-box">
+                <h3>Hours</h3>
+                <p>Mon - Sun: 9 AM - 9 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Charvi Non Veg Pickles | Crafted for Taste</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('toggle');
+        });
+    </script>
+</body>
+</html>
